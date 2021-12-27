@@ -10,4 +10,3 @@ Welcome to the GetPowerMock wiki!
 | research/not_use_testcase | | 
 | research/use_old_powermock | |
 | research/use_testcase | |
-| research/verUp | |
